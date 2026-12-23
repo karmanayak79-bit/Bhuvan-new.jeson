@@ -6,7 +6,7 @@
         "Allowoffline": true
     },
     {
-        "device_id": "682a8db215baa262",
+        "device_id": "sdc",
         "key": "sir123",
         "expirydate": "20-12-2026",
         "Allowoffline": false
@@ -14,7 +14,7 @@
     {
         "device_id": "bed00a4b5c6a2d93",
         "key": "karma876",
-        "expirydate": "20-12-2026",
+        "expirydate": "28-12-2026",
         "Allowoffline": false
     }
 ]
